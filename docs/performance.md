@@ -8,9 +8,9 @@
 
 | Sida | LCP | CLS | JavaScript | Bilder | Totalt |
 |---|---|---|---|---|---|
-| Startsidan | | | | | |
-| En guide | | | | | |
-| En tur | | | | | |
+| Startsidan | 0,8 s | 0 | 133 kB | 0 kB | 151 kB |
+| En guide | 2,3 s | 0 | 133 kB | 0 kB | 144 kB |
+| En tur | 2,3 s | 0,03 | 130 kB | 0 kB | 147 kB |
 
 **Vad som är LCP-elementet på startsidan:** *(DevTools → Performance → Local metrics)*
 

@@ -1,0 +1,23 @@
+{
+  "Startsidan": {
+    "lcp": 0.8,
+    "cls": 0,
+    "js": 133,
+    "images": 0,
+    "total": 151
+  },
+  "En guide": {
+    "lcp": 2.3,
+    "cls": 0,
+    "js": 133,
+    "images": 0,
+    "total": 144
+  },
+  "En tur": {
+    "lcp": 2.3,
+    "cls": 0.03,
+    "js": 130,
+    "images": 0,
+    "total": 147
+  }
+}
